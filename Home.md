@@ -1,6 +1,7 @@
 Welcome to the MyFinance wiki!
 
 What is MyFinance
+
 This Application is Built to create online alerts for stock market.
 Technologies Used ~
 
