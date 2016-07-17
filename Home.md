@@ -7,9 +7,10 @@ Technologies Used ~
 
 - Spring Core
 - MYSQL database
-- YahooFinance Web Service
+- Google Finance Web Service
 - Javax Email API
 - Spring-Cron Quartz Scheduler
+- OAAuth2.0 for Login
 
 
 
